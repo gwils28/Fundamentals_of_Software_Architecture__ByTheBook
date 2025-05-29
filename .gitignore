@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+# Local working files (the book itself is never committed)
+.work/
+*.pdf
+*.log
+.DS_Store
