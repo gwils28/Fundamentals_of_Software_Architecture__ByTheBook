@@ -1,0 +1,12 @@
+ipykernel
+jupyterlab
+jupytext
+matplotlib
+nbclient
+nbformat
+networkx
+numpy
+pandas
+pytest
+ruff
+scipy

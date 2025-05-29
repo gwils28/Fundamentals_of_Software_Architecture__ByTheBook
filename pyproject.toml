@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "archkit"
+version = "0.1.0"
+description = "Teaching tools for the Fundamentals of Software Architecture - By The Book notebooks"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["archkit*"]
+
+[tool.setuptools.package-data]
+archkit = ["fonts/*.ttf", "fonts/OFL.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["*.ipynb"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "E501", "F"]
+ignore = ["E402"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/**/*.py" = ["E501"]
