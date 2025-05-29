@@ -1,0 +1,98 @@
+# Fundamentals of Software Architecture - *By The Book*
+
+[Version française](README.fr.md)
+
+Teaching Jupyter notebooks that accompany the reading of **Fundamentals of Software Architecture: A Modern
+Engineering Approach** (Mark Richards and Neal Ford, 2nd edition, O'Reilly, 2025): illustrated lectures,
+simulations, hand-written implementations and worked exercises, chapter by chapter. Every notebook exists in
+**French and English**, with the same code.
+
+## Goal and audience
+
+For readers who can program and want to understand architecture finely: what each concept solves, what it costs,
+when to prefer something else. No prior knowledge of architecture is assumed. Every notion follows the same thread:
+**the problem, the intuition, the formalisation, the experiment, the trade-offs, the key takeaway**.
+
+Each chapter ends with an exercise notebook. Part A answers all the discussion questions the book asks (rephrased);
+part B offers original exercises with full solutions, plus the katas of the book where they fit.
+
+The running example is *Backbeat*, a fictional company that sells tickets for jazz clubs and festivals. It grows from
+4 to 60 developers, and its architecture changes with it. Its figures are invented for teaching: the simulations
+illustrate mechanisms, they are not benchmarks.
+
+## Contents
+
+### Part I - Foundations
+
+| Chapter | Topic | Status |
+|---|---|---|
+| 1 | Introduction: what is software architecture? | planned |
+| 2 | Architectural thinking | planned |
+| 3 | Modularity | planned |
+| 4 | Architectural characteristics defined | planned |
+| 5 | Identifying architectural characteristics | planned |
+| 6 | Measuring and governing characteristics | planned |
+| 7 | The scope of characteristics: architectural quanta | planned |
+| 8 | Component-based thinking | planned |
+
+### Part II - Architecture styles
+
+| Chapter | Topic | Status |
+|---|---|---|
+| 9 | Foundations of architecture styles | planned |
+| 10 | Layered architecture | planned |
+| 11 | Modular monolith | planned |
+| 12 | Pipeline architecture | planned |
+| 13 | Microkernel architecture | planned |
+| 14 | Service-based architecture | planned |
+| 15 | Event-driven architecture | planned |
+| 16 | Space-based architecture | planned |
+| 17 | Orchestration-driven SOA | planned |
+| 18 | Microservices | planned |
+| 19 | Choosing the appropriate style | planned |
+| 20 | Architectural patterns | planned |
+
+### Part III - Techniques and soft skills
+
+| Chapter | Topic | Status |
+|---|---|---|
+| 21 | Architectural decisions | planned |
+| 22 | Analyzing architecture risk | planned |
+| 23 | Diagramming architecture | planned |
+| 24 | Making teams effective | planned |
+| 25 | Negotiation and leadership | planned |
+| 26 | Architectural intersections | planned |
+| 27 | The laws of software architecture, revisited | planned |
+
+## Repository layout
+
+```
+src/fr/<chapter>/, src/en/<chapter>/   notebook sources (jupytext, percent format)
+fr/<chapter>/, en/<chapter>/           executed notebooks (generated)
+archkit/                               Python package: charter style, architecture diagrams, bilingual labels,
+                                       simulation engine, code metrics, and one module per chapter
+tools/                                 build and French-English parity check
+tests/                                 unit tests, including the figures quoted in the notebooks
+GLOSSARY.md                            French-English terminology
+```
+
+The build refuses a diagram whose text overflows its box or whose boxes overlap. Figures follow the colour charter of
+[my blog](https://gwils28.github.io/charte/).
+
+## Installation
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+pip install -e .
+python -m ipykernel install --sys-prefix --name archkit
+jupyter lab
+```
+
+Build both languages and run the checks with `make all`; a single chapter with `make chapter C=01_introduction`.
+
+## Reference
+
+M. Richards and N. Ford, *Fundamentals of Software Architecture*, 2nd edition, O'Reilly Media, 2025. The text and
+figures of the book are not reproduced: the notebooks rephrase, explain and extend its ideas. The star ratings of the
+styles are the authors', quoted for discussion.

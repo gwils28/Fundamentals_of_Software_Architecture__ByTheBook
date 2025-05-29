@@ -1,0 +1,100 @@
+# Fundamentals of Software Architecture - *By The Book*
+
+[English version](README.md)
+
+Notebooks Jupyter pédagogiques qui accompagnent la lecture de **Fundamentals of Software Architecture: A Modern
+Engineering Approach** (Mark Richards et Neal Ford, 2e édition, O'Reilly, 2025) : cours illustrés, simulations,
+implémentations à la main et exercices corrigés, chapitre par chapitre. Chaque notebook existe en **français et en
+anglais**, avec le même code.
+
+## Objectif et public
+
+Pour les lecteurs qui savent programmer et veulent comprendre finement l'architecture : ce que chaque concept résout, ce
+qu'il coûte, quand préférer autre chose. Aucune connaissance préalable en architecture n'est supposée. Chaque notion
+suit le même fil : **le problème, l'intuition, la formalisation, l'expérience, les compromis, ce qu'il faut retenir**.
+
+Chaque chapitre se termine par un notebook d'exercices. La partie A répond à toutes les questions de discussion posées
+par le livre (reformulées) ; la partie B propose des exercices originaux entièrement corrigés, ainsi que les katas du
+livre quand ils s'y prêtent.
+
+Le fil rouge est *Backbeat*, une entreprise fictive qui vend des billets pour des clubs de jazz et des festivals. Elle
+passe de 4 à 60 développeurs, et son architecture change avec elle. Ses chiffres sont inventés pour l'enseignement : les
+simulations illustrent des mécanismes, ce ne sont pas des mesures de performance.
+
+## Sommaire
+
+### Partie I - Fondations
+
+| Chapitre | Sujet | État |
+|---|---|---|
+| 1 | Introduction : qu'est-ce que l'architecture logicielle ? | à venir |
+| 2 | Penser en architecte | à venir |
+| 3 | La modularité | à venir |
+| 4 | Définir les caractéristiques d'architecture | à venir |
+| 5 | Identifier les caractéristiques | à venir |
+| 6 | Mesurer et gouverner les caractéristiques | à venir |
+| 7 | La portée des caractéristiques : les quanta | à venir |
+| 8 | Penser en composants | à venir |
+
+### Partie II - Styles d'architecture
+
+| Chapitre | Sujet | État |
+|---|---|---|
+| 9 | Les bases des styles d'architecture | à venir |
+| 10 | L'architecture en couches | à venir |
+| 11 | Le monolithe modulaire | à venir |
+| 12 | L'architecture en pipeline | à venir |
+| 13 | L'architecture micronoyau | à venir |
+| 14 | L'architecture basée sur des services | à venir |
+| 15 | L'architecture pilotée par les événements | à venir |
+| 16 | L'architecture basée sur l'espace | à venir |
+| 17 | La SOA orchestrée | à venir |
+| 18 | Les microservices | à venir |
+| 19 | Choisir le bon style | à venir |
+| 20 | Les patrons d'architecture | à venir |
+
+### Partie III - Techniques et savoir-être
+
+| Chapitre | Sujet | État |
+|---|---|---|
+| 21 | Les décisions d'architecture | à venir |
+| 22 | Analyser les risques | à venir |
+| 23 | Dessiner l'architecture | à venir |
+| 24 | Rendre les équipes efficaces | à venir |
+| 25 | Négociation et leadership | à venir |
+| 26 | Les intersections de l'architecture | à venir |
+| 27 | Les lois de l'architecture, revisitées | à venir |
+
+## Organisation du dépôt
+
+```
+src/fr/<chapitre>/, src/en/<chapitre>/   sources des notebooks (jupytext, format percent)
+fr/<chapitre>/, en/<chapitre>/           notebooks exécutés (générés)
+archkit/                                 paquet Python : charte graphique, diagrammes d'architecture, libellés
+                                         bilingues, moteur de simulation, métriques de code, un module par chapitre
+tools/                                   construction et contrôle de parité français-anglais
+tests/                                   tests unitaires, dont les chiffres cités dans les notebooks
+GLOSSARY.md                              terminologie français-anglais
+```
+
+La construction refuse un diagramme dont un texte déborde de sa boîte ou dont les boîtes se chevauchent. Les figures
+suivent la charte graphique de [mon blog](https://gwils28.github.io/charte/).
+
+## Installation
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+pip install -e .
+python -m ipykernel install --sys-prefix --name archkit
+jupyter lab
+```
+
+Pour construire les deux langues et lancer les contrôles : `make all` ; pour un seul chapitre :
+`make chapter C=01_introduction`.
+
+## Référence
+
+M. Richards et N. Ford, *Fundamentals of Software Architecture*, 2e édition, O'Reilly Media, 2025. Les textes et les
+figures du livre ne sont pas reproduits : les notebooks reformulent, expliquent et prolongent ses idées. Les notes en
+étoiles des styles sont celles des auteurs, citées pour être discutées.
