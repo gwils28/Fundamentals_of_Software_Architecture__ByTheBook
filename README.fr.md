@@ -27,7 +27,7 @@ simulations illustrent des mécanismes, ce ne sont pas des mesures de performanc
 
 | Chapitre | Sujet | État |
 |---|---|---|
-| 1 | Introduction : qu'est-ce que l'architecture logicielle ? | à venir |
+| 1 | [Introduction : qu'est-ce que l'architecture logicielle ?](fr/01_introduction/README.md) | ✅ |
 | 2 | Penser en architecte | à venir |
 | 3 | La modularité | à venir |
 | 4 | Définir les caractéristiques d'architecture | à venir |

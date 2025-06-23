@@ -26,7 +26,7 @@ illustrate mechanisms, they are not benchmarks.
 
 | Chapter | Topic | Status |
 |---|---|---|
-| 1 | Introduction: what is software architecture? | planned |
+| 1 | [Introduction: what is software architecture?](en/01_introduction/README.md) | ✅ |
 | 2 | Architectural thinking | planned |
 | 3 | Modularity | planned |
 | 4 | Architectural characteristics defined | planned |
