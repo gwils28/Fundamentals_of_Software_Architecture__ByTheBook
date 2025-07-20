@@ -28,7 +28,7 @@ illustrate mechanisms, they are not benchmarks.
 |---|---|---|
 | 1 | [Introduction: what is software architecture?](en/01_introduction/README.md) | ✅ |
 | 2 | [Architectural thinking](en/02_architectural_thinking/README.md) | ✅ |
-| 3 | Modularity | planned |
+| 3 | [Modularity](en/03_modularity/README.md) | ✅ |
 | 4 | Architectural characteristics defined | planned |
 | 5 | Identifying architectural characteristics | planned |
 | 6 | Measuring and governing characteristics | planned |

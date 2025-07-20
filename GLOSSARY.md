@@ -35,3 +35,23 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | objectifs du métier | business drivers | ce qui fait réussir l'entreprise, à traduire en caractéristiques |
 | piège du goulot d'étranglement | bottleneck trap | l'architecte garde le code critique et l'équipe l'attend |
 | chemin critique | critical path | travail dont dépend tout le reste |
+
+## 03 - Modularity
+
+| Français | English | Note |
+|---|---|---|
+| module | module | regroupement logique de code lié (paquet, classe, ensemble de fonctions) |
+| modularité | modularity | fait de découper un système en morceaux, et choix des frontières |
+| granularité | granularity | taille des morceaux |
+| cohésion | cohesion | degré auquel les parties d'un module méritent d'être ensemble |
+| manque de cohésion (LCOM) | lack of cohesion in methods (LCOM) | mesure des méthodes d'une classe qui ne partagent aucun champ |
+| couplage entrant, ou afférent | afferent coupling | nombre de modules qui dépendent de moi |
+| couplage sortant, ou efférent | efferent coupling | nombre de modules dont je dépends |
+| instabilité | instability | part du couplage sortant dans le couplage total ; élevée = facile à changer |
+| abstraction | abstractness | part des classes abstraites dans un module |
+| séquence principale | main sequence | droite A + I = 1, équilibre entre abstraction et instabilité |
+| zone de douleur | zone of pain | code concret dont tout le monde dépend |
+| zone d'inutilité | zone of uselessness | abstractions que personne n'utilise |
+| connascence | connascence | lien qui oblige à modifier deux morceaux ensemble |
+| localité | locality | distance entre deux morceaux connascents |
+| situation de compétition, ou course | race condition | le résultat dépend de l'ordre d'arrivée de deux exécutions |
