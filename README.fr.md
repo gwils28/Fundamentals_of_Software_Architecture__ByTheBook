@@ -30,7 +30,7 @@ simulations illustrent des mécanismes, ce ne sont pas des mesures de performanc
 | 1 | [Introduction : qu'est-ce que l'architecture logicielle ?](fr/01_introduction/README.md) | ✅ |
 | 2 | [Penser en architecte](fr/02_architectural_thinking/README.md) | ✅ |
 | 3 | [La modularité](fr/03_modularity/README.md) | ✅ |
-| 4 | Définir les caractéristiques d'architecture | à venir |
+| 4 | [Définir les caractéristiques d'architecture](fr/04_characteristics_defined/README.md) | ✅ |
 | 5 | Identifier les caractéristiques | à venir |
 | 6 | Mesurer et gouverner les caractéristiques | à venir |
 | 7 | La portée des caractéristiques : les quanta | à venir |

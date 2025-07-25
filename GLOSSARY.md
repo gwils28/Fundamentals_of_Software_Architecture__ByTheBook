@@ -55,3 +55,22 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | connascence | connascence | lien qui oblige à modifier deux morceaux ensemble |
 | localité | locality | distance entre deux morceaux connascents |
 | situation de compétition, ou course | race condition | le résultat dépend de l'ordre d'arrivée de deux exécutions |
+
+## 04 - Architectural characteristics defined
+
+| Français | English | Note |
+|---|---|---|
+| caractéristique d'architecture | architectural characteristic | qualité hors du domaine, qui influence la structure et compte pour le succès |
+| exigence non fonctionnelle | non-functional requirement | autre nom courant, que Richards et Ford évitent |
+| caractéristique explicite | explicit characteristic | écrite dans le besoin |
+| caractéristique implicite | implicit characteristic | jamais demandée, mais son absence fait échouer le projet |
+| caractéristique d'exploitation | operational characteristic | se voit quand le système tourne (disponibilité, performance) |
+| caractéristique structurelle | structural characteristic | se voit quand le code change (maintenabilité, extensibilité) |
+| caractéristique transversale | cross-cutting characteristic | traverse tous les modules (sécurité, confidentialité) |
+| disponibilité | availability | part du temps où le service peut être utilisé |
+| fiabilité | reliability | le service rendu est correct, sans perte ni erreur |
+| reprise | recoverability | capacité à repartir après une panne, avec quelles données |
+| langage omniprésent | ubiquitous language | vocabulaire défini en commun et utilisé par toute l'équipe |
+| front de Pareto | Pareto front | ensemble des compromis qu'on ne peut améliorer sans perdre ailleurs |
+| la moins mauvaise architecture | least worst architecture | celle dont le point le plus faible reste acceptable |
+| équité | fairness | caractéristique inventée pour la vente d'un festival (exercice B5) |
