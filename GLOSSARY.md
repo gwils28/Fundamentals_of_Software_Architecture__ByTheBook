@@ -74,3 +74,16 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | front de Pareto | Pareto front | ensemble des compromis qu'on ne peut améliorer sans perdre ailleurs |
 | la moins mauvaise architecture | least worst architecture | celle dont le point le plus faible reste acceptable |
 | équité | fairness | caractéristique inventée pour la vente d'un festival (exercice B5) |
+
+## 05 - Identifying architectural characteristics
+
+| Français | English | Note |
+|---|---|---|
+| caractéristique implicite | implicit characteristic | attendue sans que personne la demande (sécurité, disponibilité) |
+| caractéristique explicite | explicit characteristic | écrite ou chiffrée dans l'expression du besoin |
+| caractéristique composite | composite characteristic | se décompose en caractéristiques mesurables (l'agilité, par exemple) |
+| préoccupation du domaine | domain concern | but métier à traduire en caractéristiques |
+| scalabilité | scalability | supporter une charge qui grandit |
+| élasticité | elasticity | supporter une charge qui varie brusquement |
+| kata d'architecture | architecture kata | exercice court de conception, en groupe |
+| caractéristiques déterminantes | driving characteristics | les trois ou quatre qui orientent vraiment la structure |

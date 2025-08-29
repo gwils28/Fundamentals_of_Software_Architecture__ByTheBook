@@ -30,7 +30,7 @@ illustrate mechanisms, they are not benchmarks.
 | 2 | [Architectural thinking](en/02_architectural_thinking/README.md) | ✅ |
 | 3 | [Modularity](en/03_modularity/README.md) | ✅ |
 | 4 | [Architectural characteristics defined](en/04_characteristics_defined/README.md) | ✅ |
-| 5 | Identifying architectural characteristics | planned |
+| 5 | [Identifying architectural characteristics](en/05_identifying_characteristics/README.md) | ✅ |
 | 6 | Measuring and governing characteristics | planned |
 | 7 | The scope of characteristics: architectural quanta | planned |
 | 8 | Component-based thinking | planned |
