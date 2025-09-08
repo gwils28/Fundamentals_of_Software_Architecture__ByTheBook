@@ -32,7 +32,7 @@ simulations illustrent des mécanismes, ce ne sont pas des mesures de performanc
 | 3 | [La modularité](fr/03_modularity/README.md) | ✅ |
 | 4 | [Définir les caractéristiques d'architecture](fr/04_characteristics_defined/README.md) | ✅ |
 | 5 | [Identifier les caractéristiques](fr/05_identifying_characteristics/README.md) | ✅ |
-| 6 | Mesurer et gouverner les caractéristiques | à venir |
+| 6 | [Mesurer et gouverner les caractéristiques](fr/06_measuring_and_governing/README.md) | ✅ |
 | 7 | La portée des caractéristiques : les quanta | à venir |
 | 8 | Penser en composants | à venir |
 

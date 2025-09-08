@@ -31,7 +31,7 @@ illustrate mechanisms, they are not benchmarks.
 | 3 | [Modularity](en/03_modularity/README.md) | ✅ |
 | 4 | [Architectural characteristics defined](en/04_characteristics_defined/README.md) | ✅ |
 | 5 | [Identifying architectural characteristics](en/05_identifying_characteristics/README.md) | ✅ |
-| 6 | Measuring and governing characteristics | planned |
+| 6 | [Measuring and governing characteristics](en/06_measuring_and_governing/README.md) | ✅ |
 | 7 | The scope of characteristics: architectural quanta | planned |
 | 8 | Component-based thinking | planned |
 

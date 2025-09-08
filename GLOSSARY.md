@@ -87,3 +87,17 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | élasticité | elasticity | supporter une charge qui varie brusquement |
 | kata d'architecture | architecture kata | exercice court de conception, en groupe |
 | caractéristiques déterminantes | driving characteristics | les trois ou quatre qui orientent vraiment la structure |
+
+## 06 - Measuring and governing characteristics
+
+| Français | English | Note |
+|---|---|---|
+| centile (p95, p99) | percentile (p95, p99) | valeur sous laquelle se trouvent 95 % ou 99 % des mesures |
+| complexité cyclomatique | cyclomatic complexity | nombre de chemins indépendants dans une fonction |
+| graphe de flot | control flow graph | instructions et branchements d'une fonction |
+| couverture de code | code coverage | part du code exécutée par les tests |
+| test de mutation | mutation testing | abîmer le code pour vérifier que les tests le voient |
+| gouvernance de l'architecture | architecture governance | s'assurer que les règles décidées restent vraies |
+| fonction d'aptitude | fitness function | contrôle objectif et automatique d'une caractéristique |
+| budget de latence | latency budget | temps maximal réparti entre les étapes |
+| ingénierie du chaos | chaos engineering | provoquer des pannes pour vérifier la résistance |
