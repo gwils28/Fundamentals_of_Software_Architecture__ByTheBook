@@ -101,3 +101,19 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | fonction d'aptitude | fitness function | contrôle objectif et automatique d'une caractéristique |
 | budget de latence | latency budget | temps maximal réparti entre les étapes |
 | ingénierie du chaos | chaos engineering | provoquer des pannes pour vérifier la résistance |
+
+## 07 - The scope of characteristics: architectural quanta
+
+| Français | English | Note |
+|---|---|---|
+| quantum d'architecture (pl. quanta) | architecture quantum (pl. quanta) | plus petite partie du système qui fonctionne seule |
+| portée | scope | périmètre auquel s'applique une caractéristique |
+| couplage sémantique | semantic coupling | imposé par le métier |
+| couplage d'implémentation | implementation coupling | créé par nos choix techniques |
+| couplage statique | static coupling | câblage : ce qu'il faut pour exister et démarrer |
+| couplage dynamique | dynamic coupling | né d'un échange pendant l'exécution |
+| synchrone / asynchrone | synchronous / asynchronous | l'appelant attend la réponse, ou non |
+| contexte borné | bounded context | domaine qui garde son propre vocabulaire et ses données |
+| cloison | bulkhead | part de capacité réservée pour contenir une panne |
+| disjoncteur | circuit breaker | cesse d'appeler un service qui échoue |
+| file de messages | message queue | tampon entre un producteur et un consommateur |
