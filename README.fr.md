@@ -34,7 +34,7 @@ simulations illustrent des mécanismes, ce ne sont pas des mesures de performanc
 | 5 | [Identifier les caractéristiques](fr/05_identifying_characteristics/README.md) | ✅ |
 | 6 | [Mesurer et gouverner les caractéristiques](fr/06_measuring_and_governing/README.md) | ✅ |
 | 7 | [La portée des caractéristiques : les quanta](fr/07_scope_of_characteristics/README.md) | ✅ |
-| 8 | Penser en composants | à venir |
+| 8 | [Penser en composants](fr/08_component_based_thinking/README.md) | ✅ |
 
 ### Partie II - Styles d'architecture
 

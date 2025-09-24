@@ -33,7 +33,7 @@ illustrate mechanisms, they are not benchmarks.
 | 5 | [Identifying architectural characteristics](en/05_identifying_characteristics/README.md) | ✅ |
 | 6 | [Measuring and governing characteristics](en/06_measuring_and_governing/README.md) | ✅ |
 | 7 | [The scope of characteristics: architectural quanta](en/07_scope_of_characteristics/README.md) | ✅ |
-| 8 | Component-based thinking | planned |
+| 8 | [Component-based thinking](en/08_component_based_thinking/README.md) | ✅ |
 
 ### Part II - Architecture styles
 

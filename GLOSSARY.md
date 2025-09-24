@@ -117,3 +117,21 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | cloison | bulkhead | part de capacité réservée pour contenir une panne |
 | disjoncteur | circuit breaker | cesse d'appeler un service qui échoue |
 | file de messages | message queue | tampon entre un producteur et un consommateur |
+
+## 08 - Component-based thinking
+
+| Français | English | Note |
+|---|---|---|
+| composant logique | logical component | bloc du système qui remplit une fonction du métier ; un dossier de code |
+| architecture logique | logical architecture | les composants et leurs échanges, sans la technique |
+| architecture physique | physical architecture | services, bases, interfaces et protocoles |
+| approche par parcours | workflow approach | un composant candidat par étape d'un parcours |
+| approche acteur / action | actor/action approach | un composant candidat par action de chaque acteur, système compris |
+| piège des entités | entity trap | antipattern : un « gestionnaire » par donnée |
+| récit utilisateur | user story | demande courte écrite du point de vue de celui qui en a besoin |
+| couplage afférent (CA) | afferent coupling (CA) | nombre de composants qui dépendent de moi |
+| couplage efférent (CE) | efferent coupling (CE) | nombre de composants dont je dépends |
+| couplage temporel | temporal coupling | dépendance d'ordre, de délai ou de transaction, absente du graphe d'appels |
+| loi de Déméter | Law of Demeter | principe de moindre connaissance : en savoir le moins possible sur les autres |
+| granularité | granularity | taille des composants ou des services |
+| matrice de structure des dépendances | dependency structure matrix (DSM) | tableau croisé : qui dépend de qui |
