@@ -135,3 +135,23 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | loi de Déméter | Law of Demeter | principe de moindre connaissance : en savoir le moins possible sur les autres |
 | granularité | granularity | taille des composants ou des services |
 | matrice de structure des dépendances | dependency structure matrix (DSM) | tableau croisé : qui dépend de qui |
+
+## 09 - Foundations of architecture styles
+
+| Français | English | Note |
+|---|---|---|
+| style d'architecture | architecture style | forme générale du système : composants, déploiement, communication, données |
+| pattern | pattern | solution éprouvée à un problème précis dans un contexte précis |
+| grosse boule de boue | big ball of mud | absence de structure : tout dépend de tout |
+| partitionnement technique | technical partitioning | premier niveau du code rangé par technique (écrans, métier, données) |
+| partitionnement par domaine | domain partitioning | premier niveau du code rangé par activité du métier |
+| architecture monolithique | monolithic architecture | tout le code se déploie en une seule unité |
+| architecture distribuée | distributed architecture | plusieurs unités de déploiement qui se parlent par le réseau |
+| illusions de l'informatique distribuée | fallacies of distributed computing | croyances fausses sur le réseau, listées chez Sun à partir de 1994 |
+| couplage par tampon | stamp coupling | recevoir une structure entière pour n'en utiliser que quelques champs |
+| idempotence | idempotence | propriété d'une opération que l'on peut répéter sans changer le résultat |
+| compensation | compensating update | opération inverse qui annule une étape déjà validée |
+| trace distribuée | distributed trace | parcours d'une demande à travers les services, relié par un identifiant |
+| loi de Conway | Conway's law | un système copie la structure de communication de l'organisation |
+| manœuvre de Conway inversée | inverse Conway maneuver | former d'abord les équipes qui produiront l'architecture voulue |
+| équipe alignée sur un flux | stream-aligned team | équipe responsable d'une activité de bout en bout |

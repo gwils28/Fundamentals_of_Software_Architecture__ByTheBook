@@ -40,7 +40,7 @@ simulations illustrent des mécanismes, ce ne sont pas des mesures de performanc
 
 | Chapitre | Sujet | État |
 |---|---|---|
-| 9 | Les bases des styles d'architecture | à venir |
+| 9 | [Les bases des styles d'architecture](fr/09_style_foundations/README.md) | ✅ |
 | 10 | L'architecture en couches | à venir |
 | 11 | Le monolithe modulaire | à venir |
 | 12 | L'architecture en pipeline | à venir |
