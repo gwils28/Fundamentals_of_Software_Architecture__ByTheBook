@@ -155,3 +155,19 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | loi de Conway | Conway's law | un système copie la structure de communication de l'organisation |
 | manœuvre de Conway inversée | inverse Conway maneuver | former d'abord les équipes qui produiront l'architecture voulue |
 | équipe alignée sur un flux | stream-aligned team | équipe responsable d'une activité de bout en bout |
+
+## 10 - Layered architecture
+
+| Français | English | Note |
+|---|---|---|
+| architecture en couches | layered architecture (n-tier) | code rangé par nature technique |
+| couche de présentation | presentation layer | pages et saisies |
+| couche métier | business layer | règles de gestion |
+| couche de persistance | persistence layer | traduction des demandes en SQL |
+| couche fermée | closed layer | ne peut pas être sautée |
+| couche ouverte | open layer | facultative sur le trajet |
+| couches d'isolation | layers of isolation | un changement n'atteint pas les autres couches si le contrat tient |
+| gouffre | architecture sinkhole | requêtes transmises de couche en couche sans aucun travail |
+| passe-plat | hand-over (pass-through) | fonction qui transmet ses arguments sans rien faire |
+| unité de déploiement | deployment unit | ce qui se livre et s'arrête d'un seul coup |
+| double de test | test double | remplaçant d'un composant pendant un test |

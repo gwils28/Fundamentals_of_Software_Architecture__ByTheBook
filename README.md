@@ -40,7 +40,7 @@ illustrate mechanisms, they are not benchmarks.
 | Chapter | Topic | Status |
 |---|---|---|
 | 9 | [Foundations of architecture styles](en/09_style_foundations/README.md) | ✅ |
-| 10 | Layered architecture | planned |
+| 10 | [Layered architecture](en/10_layered/README.md) | ✅ |
 | 11 | Modular monolith | planned |
 | 12 | Pipeline architecture | planned |
 | 13 | Microkernel architecture | planned |
