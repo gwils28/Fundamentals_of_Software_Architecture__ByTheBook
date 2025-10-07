@@ -42,7 +42,7 @@ simulations illustrent des mécanismes, ce ne sont pas des mesures de performanc
 |---|---|---|
 | 9 | [Les bases des styles d'architecture](fr/09_style_foundations/README.md) | ✅ |
 | 10 | [L'architecture en couches](fr/10_layered/README.md) | ✅ |
-| 11 | Le monolithe modulaire | à venir |
+| 11 | [Le monolithe modulaire](fr/11_modular_monolith/README.md) | ✅ |
 | 12 | L'architecture en pipeline | à venir |
 | 13 | L'architecture micronoyau | à venir |
 | 14 | L'architecture basée sur des services | à venir |

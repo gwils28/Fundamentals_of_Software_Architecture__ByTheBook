@@ -171,3 +171,20 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | passe-plat | hand-over (pass-through) | fonction qui transmet ses arguments sans rien faire |
 | unité de déploiement | deployment unit | ce qui se livre et s'arrête d'un seul coup |
 | double de test | test double | remplaçant d'un composant pendant un test |
+
+## 11 - Modular monolith
+
+| Français | English | Note |
+|---|---|---|
+| monolithe modulaire | modular monolith | un seul bloc livré, rangé par domaine |
+| module | module | domaine ou sous-domaine du monolithe |
+| structure monolithique | monolithic structure | un dépôt, un dossier par module |
+| structure modulaire | modular structure | un paquet par module, assemblés à la livraison |
+| de pair à pair | peer to peer | un module en appelle un autre directement |
+| médiateur | mediator | composant qui appelle les modules à leur place |
+| porte publique | public door (public API) | ce qu'un module accepte de montrer aux autres |
+| accès privé | private access | import d'un fichier interne d'un autre module |
+| nœud de modules | knot of modules | modules qui dépendent les uns des autres en rond |
+| érosion | erosion | dérive progressive du code par rapport au plan |
+| grosse boule de boue | big ball of mud | système sans structure lisible |
+| extraire un service | extract a service | sortir un module du monolithe pour le déployer seul |
