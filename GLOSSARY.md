@@ -188,3 +188,22 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | érosion | erosion | dérive progressive du code par rapport au plan |
 | grosse boule de boue | big ball of mud | système sans structure lisible |
 | extraire un service | extract a service | sortir un module du monolithe pour le déployer seul |
+
+## 12 - Pipeline architecture
+
+| Français | English | Note |
+|---|---|---|
+| pipeline, tuyaux et filtres | pipeline, pipes and filters | suite d'étapes reliées à sens unique |
+| filtre | filter | étape à tâche unique, indépendante des autres |
+| tuyau | pipe | lien à sens unique entre deux filtres |
+| producteur | producer (source) | fait entrer les données |
+| transformateur | transformer | un enregistrement entre, un sort |
+| testeur | tester | laisse passer un enregistrement, ou non |
+| consommateur | consumer (sink) | termine le flux |
+| par lots | in batches | chaque étape finit tout avant la suivante |
+| au fil de l'eau | streaming | chaque enregistrement avance seul jusqu'au bout |
+| goulet | bottleneck | étape la plus lente, qui fixe le débit |
+| débit | throughput | nombre d'enregistrements traités par seconde |
+| contre-pression | backpressure | un tuyau plein bloque l'étape précédente |
+| idempotent | idempotent | même résultat si l'opération est faite deux fois |
+| embranchement | fork | un filtre qui alimente plusieurs tuyaux |
