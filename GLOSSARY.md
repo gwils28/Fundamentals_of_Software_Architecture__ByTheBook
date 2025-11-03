@@ -207,3 +207,19 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | contre-pression | backpressure | un tuyau plein bloque l'étape précédente |
 | idempotent | idempotent | même résultat si l'opération est faite deux fois |
 | embranchement | fork | un filtre qui alimente plusieurs tuyaux |
+
+## 13 - Microkernel architecture
+
+| Français | English | Note |
+|---|---|---|
+| micronoyau, architecture à greffons | microkernel, plug-in architecture | un cœur minimal entouré de composants qui portent les cas particuliers |
+| cœur | core system | ce qui est commun et stable ; le déroulement ordinaire |
+| greffon | plug-in | composant autonome qui ajoute ou spécialise un comportement |
+| registre | registry | annuaire qui dit quel greffon répond à quel besoin |
+| contrat | contract | ce que le cœur envoie, ce qu'il reçoit, et les opérations attendues |
+| adaptateur | adapter | traduit une interface étrangère vers le contrat du système |
+| degré de micronoyau | microkern-ality | moins le cœur est utile seul, plus le système est un micronoyau |
+| cœur volatil | volatile core | cœur qui change souvent ; annule le bénéfice du style |
+| test de contrat | contract test | mêmes vérifications jouées sur toutes les implémentations d'un contrat |
+| enfer des dépendances | dependency hell | exigences de versions incompatibles entre composants |
+| isomorphisme domaine / architecture | domain/architecture isomorphism | la forme du problème ressemble à celle du style |

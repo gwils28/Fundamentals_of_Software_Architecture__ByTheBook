@@ -44,7 +44,7 @@ simulations illustrent des mécanismes, ce ne sont pas des mesures de performanc
 | 10 | [L'architecture en couches](fr/10_layered/README.md) | ✅ |
 | 11 | [Le monolithe modulaire](fr/11_modular_monolith/README.md) | ✅ |
 | 12 | [L'architecture en pipeline](fr/12_pipeline/README.md) | ✅ |
-| 13 | L'architecture micronoyau | à venir |
+| 13 | [L'architecture micronoyau](fr/13_microkernel/README.md) | ✅ |
 | 14 | L'architecture basée sur des services | à venir |
 | 15 | L'architecture pilotée par les événements | à venir |
 | 16 | L'architecture basée sur l'espace | à venir |

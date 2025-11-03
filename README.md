@@ -43,7 +43,7 @@ illustrate mechanisms, they are not benchmarks.
 | 10 | [Layered architecture](en/10_layered/README.md) | ✅ |
 | 11 | [Modular monolith](en/11_modular_monolith/README.md) | ✅ |
 | 12 | [Pipeline architecture](en/12_pipeline/README.md) | ✅ |
-| 13 | Microkernel architecture | planned |
+| 13 | [Microkernel architecture](en/13_microkernel/README.md) | ✅ |
 | 14 | Service-based architecture | planned |
 | 15 | Event-driven architecture | planned |
 | 16 | Space-based architecture | planned |
