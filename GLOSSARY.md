@@ -223,3 +223,19 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | test de contrat | contract test | mêmes vérifications jouées sur toutes les implémentations d'un contrat |
 | enfer des dépendances | dependency hell | exigences de versions incompatibles entre composants |
 | isomorphisme domaine / architecture | domain/architecture isomorphism | la forme du problème ressemble à celle du style |
+
+## 14 - Service-based architecture
+
+| Français | English | Note |
+|---|---|---|
+| architecture basée sur des services | service-based architecture | quelques services à gros grain, souvent autour d'une base partagée |
+| service de domaine | domain service | service qui couvre un domaine entier du métier |
+| façade | API facade | entrée d'un service, qui enchaîne les étapes d'une demande |
+| transaction ACID | ACID transaction | tout ou rien, isolé, durable |
+| mise à jour compensatoire | compensating update | action qui annule une écriture déjà validée ailleurs |
+| cohérence à terme | eventual consistency | les données finissent par concorder, pas immédiatement |
+| base partagée | shared (monolithic) database | une seule base pour tous les services |
+| bibliothèque d'entités | entity library | code partagé qui décrit les tables |
+| passerelle d'API | API gateway | point d'entrée commun : sécurité, mesures, répartition |
+| répartiteur de charge | load balancer | distribue les demandes entre plusieurs instances |
+| palier | stepping stone | style intermédiaire d'une migration |
