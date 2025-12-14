@@ -239,3 +239,23 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | passerelle d'API | API gateway | point d'entrée commun : sécurité, mesures, répartition |
 | répartiteur de charge | load balancer | distribue les demandes entre plusieurs instances |
 | palier | stepping stone | style intermédiaire d'une migration |
+
+## 15 - Event-driven architecture
+
+| Français | English | Note |
+|---|---|---|
+| architecture pilotée par les événements | event-driven architecture (EDA) | des processeurs réagissent à des faits publiés sur un broker |
+| événement initiateur | initiating event | vient de l'extérieur et démarre le flux |
+| événement dérivé | derived event | publié par un processeur pour dire ce qu'il a fait |
+| processeur d'événements | event processor | service qui réagit à un type d'événement |
+| broker (courtier de messages) | event broker | transporte événements et messages dans des canaux |
+| charge utile | payload | contenu d'un événement : clé seule ou données |
+| événement anémique | anaemic event | trop pauvre pour que l'abonné sache quoi faire |
+| événement empoisonné | poison event | événement que des processeurs se renvoient sans fin |
+| nuée de moucherons | swarm of gnats | trop d'événements minuscules pour une seule action |
+| chorégraphie / médiateur | choreography / mediator | flux sans chef / flux dirigé par un composant |
+| accusé de réception | acknowledgement | confirme au broker qu'un message est traité |
+| consommateur idempotent | idempotent consumer | traiter deux fois le même message ne change rien |
+| numéro de corrélation | correlation id | relie une réponse à sa question |
+| couplage par la structure | stamp coupling | partager une structure dont on n'utilise qu'une partie |
+| cohérence à terme | eventual consistency | les copies finissent par être à jour, avec un délai |

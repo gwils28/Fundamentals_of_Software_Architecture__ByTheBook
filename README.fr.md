@@ -46,7 +46,7 @@ simulations illustrent des mécanismes, ce ne sont pas des mesures de performanc
 | 12 | [L'architecture en pipeline](fr/12_pipeline/README.md) | ✅ |
 | 13 | [L'architecture micronoyau](fr/13_microkernel/README.md) | ✅ |
 | 14 | [L'architecture basée sur des services](fr/14_service_based/README.md) | ✅ |
-| 15 | L'architecture pilotée par les événements | à venir |
+| 15 | [L'architecture pilotée par les événements](fr/15_event_driven/README.md) | ✅ |
 | 16 | L'architecture basée sur l'espace | à venir |
 | 17 | La SOA orchestrée | à venir |
 | 18 | Les microservices | à venir |
