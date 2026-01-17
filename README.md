@@ -46,7 +46,7 @@ illustrate mechanisms, they are not benchmarks.
 | 13 | [Microkernel architecture](en/13_microkernel/README.md) | ✅ |
 | 14 | [Service-based architecture](en/14_service_based/README.md) | ✅ |
 | 15 | [Event-driven architecture](en/15_event_driven/README.md) | ✅ |
-| 16 | Space-based architecture | planned |
+| 16 | [Space-based architecture](en/16_space_based/README.md) | ✅ |
 | 17 | Orchestration-driven SOA | planned |
 | 18 | Microservices | planned |
 | 19 | Choosing the appropriate style | planned |

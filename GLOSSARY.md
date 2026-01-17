@@ -259,3 +259,22 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | numéro de corrélation | correlation id | relie une réponse à sa question |
 | couplage par la structure | stamp coupling | partager une structure dont on n'utilise qu'une partie |
 | cohérence à terme | eventual consistency | les copies finissent par être à jour, avec un délai |
+
+## 16 - Space-based architecture
+
+| Français | English | Note |
+|---|---|---|
+| architecture basée sur l'espace | space-based architecture | données en mémoire dans des unités répliquées, base en arrière-plan |
+| espace de tuples | tuple space | mémoire partagée où des processeurs déposent et lisent des données |
+| unité de traitement | processing unit | code métier et cache en mémoire, répliqués selon la charge |
+| intergiciel virtualisé | virtualized middleware | grilles de messages, de données, de traitement et gestionnaire de déploiement |
+| grille de données | data grid | tient les caches des unités synchronisés |
+| pompe de données | data pump | file asynchrone qui emporte les mises à jour vers la base |
+| écrivain / lecteur de données | data writer / data reader | seuls composants qui connaissent la base |
+| cache répliqué | replicated cache | chaque unité possède toutes les données |
+| cache distribué | distributed cache | données dans un cache extérieur, interrogé par le réseau |
+| cache de proximité | near cache | petit extrait local devant un cache central |
+| collision de données | data collision | deux mises à jour qui se croisent pendant la réplication |
+| latence de réplication | replication latency | temps pour qu'une mise à jour atteigne les autres copies |
+| démarrage à froid | cold start | rechargement du cache quand plus aucune unité ne le détient |
+| verrou optimiste | optimistic lock | écriture refusée si la donnée a changé depuis la lecture |
