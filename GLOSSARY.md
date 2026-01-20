@@ -278,3 +278,20 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | latence de réplication | replication latency | temps pour qu'une mise à jour atteigne les autres copies |
 | démarrage à froid | cold start | rechargement du cache quand plus aucune unité ne le détient |
 | verrou optimiste | optimistic lock | écriture refusée si la donnée a changé depuis la lecture |
+
+## 17 - Orchestration-driven SOA
+
+| Français | English | Note |
+|---|---|---|
+| SOA pilotée par l'orchestration | orchestration-driven SOA | services rangés par nature technique, reliés par un bus central |
+| bus de services d'entreprise | enterprise service bus (ESB) | route, traduit et enchaîne les messages entre systèmes |
+| moteur d'orchestration | orchestration engine | exécute les enchaînements d'étapes et les transactions |
+| service métier | business service | point d'entrée sans code : un nom et des données |
+| service d'entreprise | enterprise service | brique fine partagée par toute l'organisation |
+| service applicatif | application service | utile à une seule application, non partagé |
+| service d'infrastructure | infrastructure service | sécurité, journaux, surveillance |
+| modèle canonique | canonical model | format unique imposé à tous pour une même notion |
+| contexte délimité | bounded context | zone où une notion a un seul sens (DDD) |
+| couche anticorruption | anti-corruption layer | traduit un modèle étranger à la frontière du système |
+| hub d'intégration | integration hub | point central qui relie des systèmes hétérogènes |
+| SOA accidentelle | accidental SOA | antipatron : le métier glisse peu à peu dans le bus |
