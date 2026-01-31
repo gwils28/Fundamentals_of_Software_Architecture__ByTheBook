@@ -295,3 +295,23 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | couche anticorruption | anti-corruption layer | traduit un modèle étranger à la frontière du système |
 | hub d'intégration | integration hub | point central qui relie des systèmes hétérogènes |
 | SOA accidentelle | accidental SOA | antipatron : le métier glisse peu à peu dans le bus |
+
+## 18 - Microservices
+
+| Français | English | Note |
+|---|---|---|
+| contexte délimité | bounded context | frontière où les mots, le code et les données ont un seul sens |
+| désintégrateurs / intégrateurs | disintegrators / integrators | raisons de séparer / de regrouper des services |
+| grains de sable | grains of sand | antipatron : services trop fins |
+| couche d'API | API layer, API gateway | aiguillage et sécurité, sans règle métier |
+| side-car | sidecar | processus voisin du service, porte les fonctions techniques |
+| maillage de services | service mesh | side-cars reliés à un plan de contrôle |
+| micro-interface | micro-frontend | morceau d'écran livré par l'équipe du domaine |
+| disjoncteur | circuit breaker | cesse d'appeler un service malade, puis essaie de nouveau |
+| cloison | bulkhead | ressources réservées pour qu'une panne ne se propage pas |
+| délai maximal | timeout | durée au-delà de laquelle on n'attend plus |
+| chorégraphie | choreography | chaque service réagit aux événements, sans chef |
+| orchestration | orchestration | un service dédié déroule les étapes |
+| saga | saga | suite de transactions locales, défaites en cas d'échec |
+| compensation | compensating transaction | action qui défait une étape déjà validée |
+| monolithe distribué | distributed monolith | plusieurs services, un seul quantum |
