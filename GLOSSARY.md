@@ -315,3 +315,17 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | saga | saga | suite de transactions locales, défaites en cas d'échec |
 | compensation | compensating transaction | action qui défait une étape déjà validée |
 | monolithe distribué | distributed monolith | plusieurs services, un seul quantum |
+
+## 19 - Choosing the appropriate style
+
+| Français | English | Note |
+|---|---|---|
+| style d'architecture | architecture style | forme générale d'un système : découpage, déploiement, communication |
+| critère de décision | decision criterion | ce qui départage deux styles : caractéristiques, données, organisation, communication |
+| isomorphisme domaine/architecture | domain/architecture isomorphism | la forme du problème ressemble à celle du style |
+| quantum d'architecture | architecture quantum | partie déployable seule, avec ses propres caractéristiques |
+| analyse de sensibilité | sensitivity analysis | vérifier si le choix change quand les poids changent |
+| note pondérée | weighted score | moyenne des étoiles selon l'importance des critères |
+| seuil éliminatoire | cut-off threshold | un style trop faible sur un critère vital est écarté |
+| architecture hybride | hybrid architecture | plusieurs styles réunis dans un même système |
+| grille en mémoire | in-memory data grid | copies de données partagées entre machines, sans base sur le chemin |

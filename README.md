@@ -49,7 +49,7 @@ illustrate mechanisms, they are not benchmarks.
 | 16 | [Space-based architecture](en/16_space_based/README.md) | ✅ |
 | 17 | [Orchestration-driven SOA](en/17_orchestrated_soa/README.md) | ✅ |
 | 18 | [Microservices](en/18_microservices/README.md) | ✅ |
-| 19 | Choosing the appropriate style | planned |
+| 19 | [Choosing the appropriate style](en/19_choosing_a_style/README.md) | ✅ |
 | 20 | Architectural patterns | planned |
 
 ### Part III - Techniques and soft skills
