@@ -51,7 +51,7 @@ simulations illustrent des mécanismes, ce ne sont pas des mesures de performanc
 | 17 | [La SOA orchestrée](fr/17_orchestrated_soa/README.md) | ✅ |
 | 18 | [Les microservices](fr/18_microservices/README.md) | ✅ |
 | 19 | [Choisir le bon style](fr/19_choosing_a_style/README.md) | ✅ |
-| 20 | Les patrons d'architecture | à venir |
+| 20 | [Les patrons d'architecture](fr/20_architectural_patterns/README.md) | ✅ |
 
 ### Partie III - Techniques et savoir-être
 

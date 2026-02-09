@@ -329,3 +329,19 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | seuil éliminatoire | cut-off threshold | un style trop faible sur un critère vital est écarté |
 | architecture hybride | hybrid architecture | plusieurs styles réunis dans un même système |
 | grille en mémoire | in-memory data grid | copies de données partagées entre machines, sans base sur le chemin |
+
+## 20 - Architectural patterns
+
+| Français | English | Note |
+|---|---|---|
+| patron d'architecture | architectural pattern | réponse connue à un problème, dans un contexte |
+| architecture hexagonale (ports et adaptateurs) | hexagonal architecture (ports and adapters) | le métier au centre, les techniques autour |
+| side-car | sidecar | programme voisin d'un service, qui porte l'exploitation |
+| maillage de services | service mesh | ensemble des side-cars et de leur plan de contrôle |
+| plan de contrôle | control plane | configure tous les side-cars |
+| couplage orthogonal | orthogonal coupling | deux préoccupations indépendantes qui doivent se croiser |
+| disjoncteur | circuit breaker | cesse d'appeler un service en panne pendant un moment |
+| orchestration | orchestration | un service dirige le flux et en garde l'état |
+| CQRS | CQRS (command-query responsibility segregation) | modèles séparés pour écrire et pour lire |
+| modèle de lecture | read model | table préparée pour un écran, mise à jour avec un retard |
+| un broker par domaine | domain-broker pattern | chaque domaine possède son infrastructure d'événements |
