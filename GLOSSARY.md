@@ -345,3 +345,19 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | CQRS | CQRS (command-query responsibility segregation) | modèles séparés pour écrire et pour lire |
 | modèle de lecture | read model | table préparée pour un écran, mise à jour avec un retard |
 | un broker par domaine | domain-broker pattern | chaque domaine possède son infrastructure d'événements |
+
+## 21 - Architectural decisions
+
+| Français | English | Note |
+|---|---|---|
+| décision d'architecture | architecture decision | touche la structure, les caractéristiques, les dépendances, les interfaces ou la construction |
+| se couvrir | Covering Your Assets | antipattern : repousser une décision par peur de se tromper |
+| jour sans fin | Groundhog Day | antipattern : rediscuter sans cesse, faute de raisons écrites |
+| architecture par e-mail | Email-Driven Architecture | antipattern : décision perdue dans les messageries |
+| dernier moment raisonnable | last responsible moment | attendre d'en savoir assez, sans bloquer l'équipe |
+| fiche de décision (ADR) | architecture decision record (ADR) | titre, statut, contexte, décision, conséquences |
+| registre des décisions | decision log | l'ensemble des fiches, numérotées |
+| remplacée par | superseded by | statut d'une décision annulée par une plus récente |
+| demande d'avis (RFC) | request for comments (RFC) | brouillon ouvert aux avis jusqu'à une date fixée |
+| conformité | compliance | comment on vérifie que la décision est appliquée |
+| justification | justification | la raison technique **et** la valeur pour le métier |
