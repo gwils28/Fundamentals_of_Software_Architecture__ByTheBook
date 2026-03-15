@@ -57,7 +57,7 @@ illustrate mechanisms, they are not benchmarks.
 | Chapter | Topic | Status |
 |---|---|---|
 | 21 | [Architectural decisions](en/21_architectural_decisions/README.md) | ✅ |
-| 22 | Analyzing architecture risk | planned |
+| 22 | [Analyzing architecture risk](en/22_analyzing_risk/README.md) | ✅ |
 | 23 | Diagramming architecture | planned |
 | 24 | Making teams effective | planned |
 | 25 | Negotiation and leadership | planned |

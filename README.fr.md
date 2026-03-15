@@ -58,7 +58,7 @@ simulations illustrent des mécanismes, ce ne sont pas des mesures de performanc
 | Chapitre | Sujet | État |
 |---|---|---|
 | 21 | [Les décisions d'architecture](fr/21_architectural_decisions/README.md) | ✅ |
-| 22 | Analyser les risques | à venir |
+| 22 | [Analyser les risques](fr/22_analyzing_risk/README.md) | ✅ |
 | 23 | Dessiner l'architecture | à venir |
 | 24 | Rendre les équipes efficaces | à venir |
 | 25 | Négociation et leadership | à venir |

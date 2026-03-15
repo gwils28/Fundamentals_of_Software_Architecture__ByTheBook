@@ -361,3 +361,20 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | demande d'avis (RFC) | request for comments (RFC) | brouillon ouvert aux avis jusqu'à une date fixée |
 | conformité | compliance | comment on vérifie que la décision est appliquée |
 | justification | justification | la raison technique **et** la valeur pour le métier |
+
+## 22 - Analyzing architecture risk
+
+| Français | English | Note |
+|---|---|---|
+| matrice des risques | risk matrix | gravité × probabilité, de 1 à 9 |
+| gravité | impact | effet du risque s'il se réalise, de 1 à 3 |
+| probabilité | likelihood | chances qu'il se réalise, de 1 à 3 |
+| évaluation des risques | risk assessment | tableau critères × domaines |
+| direction du risque | direction of risk | en hausse, en baisse ou stable, d'après des mesures |
+| risk storming | risk storming | atelier : identifier seul, s'accorder, réduire ensemble |
+| réduction du risque | risk mitigation | changer l'architecture pour baisser gravité ou probabilité |
+| ancrage | anchoring | une première estimation entendue attire les suivantes |
+| engagement de service | service-level agreement (SLA) | contractuel, souvent avec des pénalités |
+| objectif de service | service-level objective (SLO) | visé, sans engagement contractuel |
+| patron de l'ambulance | Ambulance pattern | une voie prioritaire pour les demandes urgentes |
+| salle d'attente virtuelle | virtual waiting room | fait entrer les visiteurs par vagues |
