@@ -378,3 +378,18 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | objectif de service | service-level objective (SLO) | visé, sans engagement contractuel |
 | patron de l'ambulance | Ambulance pattern | une voie prioritaire pour les demandes urgentes |
 | salle d'attente virtuelle | virtual waiting room | fait entrer les visiteurs par vagues |
+
+## 23 - Diagramming architecture
+
+| Français | English | Note |
+|---|---|---|
+| cohérence de représentation | representational consistency | montrer la partie dans l'ensemble avant de changer de vue |
+| attachement irrationnel à l'artefact | irrational artifact attachment | défendre un objet à proportion du temps passé à le fabriquer |
+| modèle C4 | C4 model | quatre niveaux de zoom : contexte, conteneurs, composants, code |
+| contexte (C4) | context (C4) | le système en une boîte, avec ses acteurs et ses voisins |
+| conteneur (C4) | container (C4) | chose qui s'exécute ou stocke des données séparément ; rien à voir avec Docker |
+| diagramme de séquence | sequence diagram | montre l'ordre des échanges et qui attend qui |
+| légende | key | explique formes, couleurs et traits d'un schéma |
+| calque sémantique | semantic layer | couche de dessin qui porte un sens, ajoutée à la topologie |
+| schéma comme code | diagram as code | schéma décrit par du texte, versionné et dessiné par un outil |
+| schéma périmé | stale diagram | schéma dont les liens ne correspondent plus au code |
