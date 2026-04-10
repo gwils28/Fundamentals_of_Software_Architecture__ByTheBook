@@ -59,7 +59,7 @@ illustrate mechanisms, they are not benchmarks.
 | 21 | [Architectural decisions](en/21_architectural_decisions/README.md) | ✅ |
 | 22 | [Analyzing architecture risk](en/22_analyzing_risk/README.md) | ✅ |
 | 23 | [Diagramming architecture](en/23_diagramming/README.md) | ✅ |
-| 24 | Making teams effective | planned |
+| 24 | [Making teams effective](en/24_effective_teams/README.md) | ✅ |
 | 25 | Negotiation and leadership | planned |
 | 26 | Architectural intersections | planned |
 | 27 | The laws of software architecture, revisited | planned |

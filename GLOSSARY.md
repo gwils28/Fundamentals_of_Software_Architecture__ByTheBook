@@ -393,3 +393,19 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | calque sémantique | semantic layer | couche de dessin qui porte un sens, ajoutée à la topologie |
 | schéma comme code | diagram as code | schéma décrit par du texte, versionné et dessiné par un outil |
 | schéma périmé | stale diagram | schéma dont les liens ne correspondent plus au code |
+
+## 24 - Making teams effective
+
+| Français | English | Note |
+|---|---|---|
+| contraintes, limites (la « pièce ») | constraints, boundaries (the "room") | espace de liberté laissé à l'équipe par l'architecte |
+| architecte contrôleur | control-freak architect | décide de tout, limites trop serrées |
+| architecte de salon | armchair architect | absent, loin du code, limites trop lâches |
+| leadership élastique | elastic leadership | présence ajustée à l'équipe (Roy Osherove) |
+| perte de processus | process loss | écart entre production potentielle et réelle d'une équipe |
+| loi de Brooks | Brooks's law | ajouter des personnes à un projet en retard le retarde encore |
+| ignorance pluraliste | pluralistic ignorance | chacun approuve en public ce qu'il rejette en privé |
+| dilution de la responsabilité | diffusion of responsibility | chacun suppose qu'un autre s'en charge |
+| liste de contrôle | checklist | points indépendants, importants, faciles à oublier |
+| effet Hawthorne | Hawthorne effect | on change de comportement quand on se sait observé |
+| droits de décision | decision rights | qui décide seul, qui propose, qui valide |
