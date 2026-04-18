@@ -409,3 +409,19 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | liste de contrôle | checklist | points indépendants, importants, faciles à oublier |
 | effet Hawthorne | Hawthorne effect | on change de comportement quand on se sait observé |
 | droits de décision | decision rights | qui décide seul, qui propose, qui valide |
+
+## 25 - Negotiation and leadership
+
+| Français | English | Note |
+|---|---|---|
+| position, intérêt | position, interest | ce que l'on réclame, et pourquoi on le réclame (Fisher et Ury) |
+| les « neuf » de disponibilité | nines of availability | trois neuf = 99,9 %, soit 8 h 46 min d'arrêt par an |
+| diviser pour régner | divide and conquer | réserver une exigence à la partie qui en a besoin |
+| panne de cause commune | common-cause failure | panne qui touche toutes les copies à la fois |
+| la démonstration l'emporte sur la discussion | demonstration defeats discussion | mesurer ensemble plutôt que débattre |
+| les 4 C de l'architecture | the 4 Cs of architecture | communication, collaboration, clarté, concision |
+| complexité essentielle | essential complexity | complexité qui vient du problème |
+| complexité accidentelle | accidental complexity | complexité ajoutée par nos choix |
+| goulot d'étranglement | bottleneck | ressource qui limite la capacité de l'ensemble |
+| travail profond, flux | deep work, flow | concentration longue, sans interruption |
+| délai de mise sur le marché | time to market | temps entre l'idée et sa disponibilité pour les clients |
