@@ -61,7 +61,7 @@ illustrate mechanisms, they are not benchmarks.
 | 23 | [Diagramming architecture](en/23_diagramming/README.md) | ✅ |
 | 24 | [Making teams effective](en/24_effective_teams/README.md) | ✅ |
 | 25 | [Negotiation and leadership](en/25_negotiation_and_leadership/README.md) | ✅ |
-| 26 | Architectural intersections | planned |
+| 26 | [Architectural intersections](en/26_architectural_intersections/README.md) | ✅ |
 | 27 | The laws of software architecture, revisited | planned |
 
 ## Repository layout

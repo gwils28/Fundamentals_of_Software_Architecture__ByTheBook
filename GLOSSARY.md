@@ -425,3 +425,21 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | goulot d'étranglement | bottleneck | ressource qui limite la capacité de l'ensemble |
 | travail profond, flux | deep work, flow | concentration longue, sans interruption |
 | délai de mise sur le marché | time to market | temps entre l'idée et sa disponibilité pour les clients |
+
+## 26 - Architectural intersections
+
+| Français | English | Note |
+|---|---|---|
+| intersection de l'architecture | architectural intersection | point de contact entre l'architecture et son environnement |
+| désalignement | misalignment | l'architecture et son environnement poursuivent des buts différents |
+| cache répliqué, cache réparti | replicated cache, partitioned cache | copie complète partout, ou une part par instance |
+| contrainte d'architecture | architectural constraint | restriction sans laquelle l'architecture n'atteint pas son but |
+| topologie de données | data topology | une base, une par domaine ou une par service |
+| manœuvre de Conway inversée | inverse Conway manoeuvre | organiser les équipes pour obtenir l'architecture voulue |
+| congruence socio-technique | socio-technical congruence | accord entre dépendances du code et conversations des équipes |
+| cloisonnement | bulkhead | réserver des ressources pour contenir une panne |
+| isomorphisme domaine-architecture | domain-to-architecture isomorphism | la forme de la solution correspond à celle du problème |
+| inconnues inconnues | unknown unknowns | ce que l'on ignore ignorer |
+| théorie de la résidualité | residuality theory | éprouver l'architecture par des chocs et noter ce qui reste (O'Reilly) |
+| garde-fou | guardrail | vérification déterministe de la sortie d'un modèle |
+| évaluation d'un modèle | evals | exemples annotés, rejoués à chaque changement de modèle |

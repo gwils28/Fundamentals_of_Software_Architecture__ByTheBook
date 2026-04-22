@@ -62,7 +62,7 @@ simulations illustrent des mécanismes, ce ne sont pas des mesures de performanc
 | 23 | [Dessiner l'architecture](fr/23_diagramming/README.md) | ✅ |
 | 24 | [Rendre les équipes efficaces](fr/24_effective_teams/README.md) | ✅ |
 | 25 | [Négociation et leadership](fr/25_negotiation_and_leadership/README.md) | ✅ |
-| 26 | Les intersections de l'architecture | à venir |
+| 26 | [Les intersections de l'architecture](fr/26_architectural_intersections/README.md) | ✅ |
 | 27 | Les lois de l'architecture, revisitées | à venir |
 
 ## Organisation du dépôt
