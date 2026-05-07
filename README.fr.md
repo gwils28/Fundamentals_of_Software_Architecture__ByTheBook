@@ -7,6 +7,11 @@ Engineering Approach** (Mark Richards et Neal Ford, 2e édition, O'Reilly, 2025)
 implémentations à la main et exercices corrigés, chapitre par chapitre. Chaque notebook existe en **français et en
 anglais**, avec le même code.
 
+| | |
+|---|---|
+| ![Graphe de dépendances avec et sans règles](docs/figures/fr/dependencies.png) | ![La lenteur de la banque se propage aux autres services](docs/figures/fr/slowness.png) |
+| ![Architecture basée sur l'espace, topologie](docs/figures/fr/in_memory_grid.png) | ![Une saga défaite étape par étape](docs/figures/fr/saga.png) |
+
 ## Objectif et public
 
 Pour les lecteurs qui savent programmer et veulent comprendre finement l'architecture : ce que chaque concept résout, ce
@@ -25,45 +30,45 @@ simulations illustrent des mécanismes, ce ne sont pas des mesures de performanc
 
 ### Partie I - Fondations
 
-| Chapitre | Sujet | État |
-|---|---|---|
-| 1 | [Introduction : qu'est-ce que l'architecture logicielle ?](fr/01_introduction/README.md) | ✅ |
-| 2 | [Penser en architecte](fr/02_architectural_thinking/README.md) | ✅ |
-| 3 | [La modularité](fr/03_modularity/README.md) | ✅ |
-| 4 | [Définir les caractéristiques d'architecture](fr/04_characteristics_defined/README.md) | ✅ |
-| 5 | [Identifier les caractéristiques](fr/05_identifying_characteristics/README.md) | ✅ |
-| 6 | [Mesurer et gouverner les caractéristiques](fr/06_measuring_and_governing/README.md) | ✅ |
-| 7 | [La portée des caractéristiques : les quanta](fr/07_scope_of_characteristics/README.md) | ✅ |
-| 8 | [Penser en composants](fr/08_component_based_thinking/README.md) | ✅ |
+| Chapitre | Sujet |
+|---|---|
+| 1 | [Introduction : qu'est-ce que l'architecture logicielle ?](fr/01_introduction/README.md) |
+| 2 | [Penser en architecte](fr/02_architectural_thinking/README.md) |
+| 3 | [La modularité](fr/03_modularity/README.md) |
+| 4 | [Définir les caractéristiques d'architecture](fr/04_characteristics_defined/README.md) |
+| 5 | [Identifier les caractéristiques](fr/05_identifying_characteristics/README.md) |
+| 6 | [Mesurer et gouverner les caractéristiques](fr/06_measuring_and_governing/README.md) |
+| 7 | [La portée des caractéristiques : les quanta](fr/07_scope_of_characteristics/README.md) |
+| 8 | [Penser en composants](fr/08_component_based_thinking/README.md) |
 
 ### Partie II - Styles d'architecture
 
-| Chapitre | Sujet | État |
-|---|---|---|
-| 9 | [Les bases des styles d'architecture](fr/09_style_foundations/README.md) | ✅ |
-| 10 | [L'architecture en couches](fr/10_layered/README.md) | ✅ |
-| 11 | [Le monolithe modulaire](fr/11_modular_monolith/README.md) | ✅ |
-| 12 | [L'architecture en pipeline](fr/12_pipeline/README.md) | ✅ |
-| 13 | [L'architecture micronoyau](fr/13_microkernel/README.md) | ✅ |
-| 14 | [L'architecture basée sur des services](fr/14_service_based/README.md) | ✅ |
-| 15 | [L'architecture pilotée par les événements](fr/15_event_driven/README.md) | ✅ |
-| 16 | [L'architecture basée sur l'espace](fr/16_space_based/README.md) | ✅ |
-| 17 | [La SOA orchestrée](fr/17_orchestrated_soa/README.md) | ✅ |
-| 18 | [Les microservices](fr/18_microservices/README.md) | ✅ |
-| 19 | [Choisir le bon style](fr/19_choosing_a_style/README.md) | ✅ |
-| 20 | [Les patrons d'architecture](fr/20_architectural_patterns/README.md) | ✅ |
+| Chapitre | Sujet |
+|---|---|
+| 9 | [Les bases des styles d'architecture](fr/09_style_foundations/README.md) |
+| 10 | [L'architecture en couches](fr/10_layered/README.md) |
+| 11 | [Le monolithe modulaire](fr/11_modular_monolith/README.md) |
+| 12 | [L'architecture en pipeline](fr/12_pipeline/README.md) |
+| 13 | [L'architecture micronoyau](fr/13_microkernel/README.md) |
+| 14 | [L'architecture basée sur des services](fr/14_service_based/README.md) |
+| 15 | [L'architecture pilotée par les événements](fr/15_event_driven/README.md) |
+| 16 | [L'architecture basée sur l'espace](fr/16_space_based/README.md) |
+| 17 | [La SOA orchestrée](fr/17_orchestrated_soa/README.md) |
+| 18 | [Les microservices](fr/18_microservices/README.md) |
+| 19 | [Choisir le bon style](fr/19_choosing_a_style/README.md) |
+| 20 | [Les patrons d'architecture](fr/20_architectural_patterns/README.md) |
 
 ### Partie III - Techniques et savoir-être
 
-| Chapitre | Sujet | État |
-|---|---|---|
-| 21 | [Les décisions d'architecture](fr/21_architectural_decisions/README.md) | ✅ |
-| 22 | [Analyser les risques](fr/22_analyzing_risk/README.md) | ✅ |
-| 23 | [Dessiner l'architecture](fr/23_diagramming/README.md) | ✅ |
-| 24 | [Rendre les équipes efficaces](fr/24_effective_teams/README.md) | ✅ |
-| 25 | [Négociation et leadership](fr/25_negotiation_and_leadership/README.md) | ✅ |
-| 26 | [Les intersections de l'architecture](fr/26_architectural_intersections/README.md) | ✅ |
-| 27 | Les lois de l'architecture, revisitées | à venir |
+| Chapitre | Sujet |
+|---|---|
+| 21 | [Les décisions d'architecture](fr/21_architectural_decisions/README.md) |
+| 22 | [Analyser les risques](fr/22_analyzing_risk/README.md) |
+| 23 | [Dessiner l'architecture](fr/23_diagramming/README.md) |
+| 24 | [Rendre les équipes efficaces](fr/24_effective_teams/README.md) |
+| 25 | [Négociation et leadership](fr/25_negotiation_and_leadership/README.md) |
+| 26 | [Les intersections de l'architecture](fr/26_architectural_intersections/README.md) |
+| 27 | [Les lois de l'architecture, revisitées](fr/27_laws_revisited/README.md) |
 
 ## Organisation du dépôt
 
