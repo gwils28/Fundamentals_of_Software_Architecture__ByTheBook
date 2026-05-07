@@ -443,3 +443,20 @@ Reference terminology of the French and English notebooks. / Terminologie de ré
 | théorie de la résidualité | residuality theory | éprouver l'architecture par des chocs et noter ce qui reste (O'Reilly) |
 | garde-fou | guardrail | vérification déterministe de la sortie d'un modèle |
 | évaluation d'un modèle | evals | exemples annotés, rejoués à chaque changement de modèle |
+
+## 27 - The laws of software architecture, revisited
+
+| Français | English | Note |
+|---|---|---|
+| compromis | trade-off | ce que l'on gagne et ce que l'on paie en même temps |
+| bibliothèque partagée | shared library | code intégré à chaque application à la compilation |
+| service partagé | shared service | code appelé par le réseau à l'exécution |
+| hors-contexte (antipattern) | Out of Context (antipattern) | analyse juste, mais sans les poids propres à la situation |
+| pondération | weighting | importance donnée à chaque critère dans un contexte |
+| point de bascule | tipping point | valeur à partir de laquelle le verdict s'inverse |
+| réutilisation | reuse | effort économisé contre coordination ajoutée |
+| gamme | spectrum | positions intermédiaires entre deux extrêmes |
+| seuil de révision | review threshold | valeur qui rouvre une décision |
+| corollaire | corollary | conséquence directe d'une loi |
+| rattrapage | catch-up | vidage de la file après une panne |
+| étude de cas (kata) | kata | exercice de conception sans corrigé unique |
